@@ -1,0 +1,461 @@
+id,name,district,sub_district,latitude,longitude,elevation_m
+32010102a,Ciriung,Kab. Bogor,Cibinong,-6.4604167,106.8564167,146.0
+32010603a,BP3K Jonggol,Kab. Bogor,Jonggol,-6.4678889,107.0658889,137.0
+32010606a,Dayeuh/Sukanagara,Kab. Bogor,Jonggol,-6.5099722,107.0199722,169.0
+32010701a,Klapanunggal,Kab. Bogor,Cileungsi,-6.4142222,106.9620833,90.0
+32010704a,Situ Tungilis,Kab. Bogor,Cileungsi,-6.4198056,107.0312778,100.0
+32010802a,Cariu,Kab. Bogor,Cariu,-6.5042222,107.1329444,128.0
+32010803a,Sinar Rasa_Tanjung rasa,Kab. Bogor,Tanjung sari,-6.6197778,107.1579722,115.0
+32011002a,Jampang,Kab. Bogor,Ciseeng,-6.4814722,106.6946667,122.0
+32011102a,Curug Serpong,Kab. Bogor,Gunung Sindur,-6.3864444,106.7266389,88.0
+32011201a,Situ Kemang,Kab. Bogor,Kemang,-6.4953889,106.7415833,144.0
+32011301a,Bojong Gede,Kab. Bogor,Bojong Gede,-6.5009,106.786,152.0
+32011302a,Cis Empang,Kab. Bogor,Bojong Gede,-6.4534444,106.7990833,134.0
+32011303a,Citayam,Kab. Bogor,Bojonggede,-6.4703889,106.8053889,127.0
+32011401a,Perkeb. Cianten,Kab. Bogor,Leuwiliang,-6.7223333,106.6037778,947.0
+32011404a,Pamijahan,Kab. Bogor,Tenjolaya,-6.6596111,106.7036111,644.0
+32011405a,PLTA Kracak_Power House,Kab. Bogor,Leuwiliang,-6.6169167,106.6441389,308.0
+32011406a,Bp3K  Leuwiliang,Kab. Bogor,Leuwiliang,-6.5635,106.6298056,
+32011407a,Dam Cianten,Kab. Bogor,Leuwiliang,-6.6414444,106.6323889,395.0
+32011504a,Cihideung,Kab. Bogor,Ciampea,-6.5933889,106.7198889,229.0
+32011505a,Cibodas,Kab. Bogor,Ciampea,-6.5473889,106.6911944,180.0
+32011701a,Cikluwung,Kab. Bogor,Pamijahan,-6.643,106.6439722,402.0
+32011702a,Citeureup Pamijahan,Kab. Bogor,Pamijahan,-6.7229722,106.6599722,262.0
+32011904a,Perkeb. Jasinga,Kab. Bogor,Jasinga,-6.4734444,106.468,133.0
+32011905a,Cigelung,Kab. Bogor,Jasinga,-6.5241667,106.415,200.0
+32012002a,Parung Panjang,Kab. Bogor,Parung Panjang,-6.38,106.5499722,53.0
+32012103a,Nanggung,Kab. Bogor,Nanggung,-6.5975,106.5395,318.0
+32012201a,Afd Bolang,Kab. Bogor,Cigudeg,-6.4360556,106.5223611,272.0
+32012202a,Perkeb. Cikasungka,Kab. Bogor,Cigudeg,-6.5527778,106.5385833,384.0
+32012205a,Empl. Toge,Kab. Bogor,Cigudeg,-6.5094167,106.5034444,154.0
+32012401a,Ciawi,Kab. Bogor,Ciawi,-6.6623611,106.8528611,495.0
+32012506a,Naringgul,Kab. Bogor,Cisarua,-6.6984722,106.9876944,1360.0
+32012507a,Cibeureum Bogor,Kab. Bogor,Cisarua,-6.7027778,106.9379722,1051.0
+32012511a,Perk Gunung Mas,Kab. Bogor,Cisarua,-6.7091389,106.9673889,1109.0
+32012602a,Gadog,Kab. Bogor,Megamendung,-6.6568889,106.8638333,517.0
+32012802a,Pondok Gedeh,Kab. Bogor,Cigombong,-6.7363611,106.81525,494.0
+32012902a,Cibalagung Bogor,Kota Bogor,Bogor barat,-6.6038611,106.7873056,261.0
+32013302a,Perk. Kahuripan,Kab. Bogor,Ciseeng,-6.4459722,106.6911944,109.0
+32013303a,BPP Ciseeng,Kab. Bogor,Ciseeng,-6.4461389,106.6875278,110.0
+32013401a,Perkebunan Cimulang,Kab. Bogor,Rancabungur,-6.5258889,106.7165833,142.0
+32013701a,Cimulang_PU,Kab. Bogor,Rancabungur,-6.5223889,106.7057222,135.0
+32014001a,Gunung Bunder,Kab. Bogor,Pamijahan,-6.6425833,106.6804722,495.0
+32162202a,Bend. Cipamingkis,Kab. Bogor,Jonggol,-6.5026944,107.0668889,64.0
+32011202a,Lanud Atang Sanjaya,Kab. Bogor,Kemang,-6.5445278,106.7553056,166.0
+32012508a,Citeko,Kab. Bogor,Cisarua,-6.6861944,106.9253333,887.0
+32020101a,PSDA Pel. Ratu 1,Kab. Sukabumi,Nagrak,-6.9854167,106.5437778,32.0
+32020102a,Pel. Ratu 2 Damkar,Kab. Sukabumi,Sukabumi,-6.9876667,106.5571667,143.0
+32020103a,Citarik,Kab. Sukabumi,Cikidang,-7.0045556,106.5917222,26.0
+32020104a,Afdl Citarik,Kab. Sukabumi,Pelabuhan ratu,-7.00125,106.6139444,93.0
+32020201a,Perkebunan Cigaru,Kab. Sukabumi,Cikembar,-7.102,106.5966667,685.0
+32020401a,Goalpara,Kab. Sukabumi,Warung Kiara,-6.8941944,106.9630278,1054.0
+32020402a,Batu Karut,Kab. Sukabumi,Sukaraja,-6.8844167,106.9850278,873.0
+32020502a,Afdl Ganesa,Kab. Sukabumi,Cisolok,-6.9353611,106.4708333,131.0
+32020503a,Cikelat,Kab. Sukabumi,Ciemas,-6.88025,106.4581667,613.0
+32020504a,Perk. Pasir Badak,Kab. Sukabumi,Tegal Buleud,-6.9245278,106.5210278,334.0
+32020607a,Cipetir,Kab. Sukabumi,Cisaat,-6.9245556,106.5210556,519.0
+32020608a,Citarik Pajagan_Cikidang,Kab. Sukabumi,Cicurug,-6.9097222,106.6092222,26.0
+32020701a,Lengkong,Kab. Sukabumi,Cicurug,-7.1309722,106.6923333,606.0
+32020703a,Perkeb. Mataram_afd. Maranginan,Kab. Sukabumi,Warung Kiara,-7.1541111,106.6701111,752.0
+32020803a,Artana,Kab. Sukabumi,Jampang Tengah,-7.0565278,106.8560278,625.0
+32020804a,Parawenuan,Kab. Sukabumi,Pelabuhan ratu,-7.1001944,106.7651667,573.0
+32020901a,Perkeb. Sukakaret,Kab. Sukabumi,Cibadak,-6.9833056,106.7166944,149.0
+32020902a,PLTA Ubrug/ PH Sentral,Kab. Sukabumi,Pelabuhan ratu,-6.9832778,106.7166944,280.0
+32020903a,Kb. Cibungur,Kab. Sukabumi,Cicurug,-6.9516111,106.7500833,352.0
+32021007a,Perkeb. Mandailing,Kab. Sukabumi,Lengkong,-6.9868056,106.7876667,341.0
+32021008a,Cicatih,Kab. Sukabumi,Surade,-6.9513056,106.7556111,278.0
+32021101a,Perkeb. Sukamaju,Kab. Sukabumi,SIMPENAN,-6.8831111,106.7731667,400.0
+32021102a,Cisekarwangi_Cibadak,Kab. Sukabumi,Pelabuhan ratu,-6.9018889,106.7682778,350.0
+32021201a,Sinagar,Kab. Sukabumi,Tegal Buleud,-6.8519722,106.8014722,518.0
+32021501a,Parakan Salak,Kab. Sukabumi,Jampang Tengah,-6.8,106.7,606.0
+32021502a,Empl.  Cisalak,Kab. Sukabumi,SUKARAJA,-6.8373889,106.6607778,650.0
+32021601a,Kec. Cicurug,Kab. Sukabumi,Warung Kiara,-6.7873056,106.7785556,576.0
+32021602a,Manggis,Kab. Sukabumi,Nyalindung,-6.7728611,106.8135833,610.0
+32021603a,Ciutara,Kab. Sukabumi,Cibadak,-6.7941111,106.7782778,496.0
+32022101a,Cikarang nguluwung_Jampang kulon,Kab. Sukabumi,Cisolok,-7.2545556,106.6245278,341.0
+32022103a,BP3K Jampang Kulon,Kab. Sukabumi,Jampang Kulon,-7.2599722,106.63,278.0
+32022204a,Perkeb. Tugu Menteng,Kab. Sukabumi,SIMPENAN,-7.1261667,106.6300833,689.0
+32022205a,Afd. Ciemas,Kab. Sukabumi,Ciemas,-7.1451944,106.5430278,524.0
+32022207a,Perkeb._Surangga,Kab. Sukabumi,Ciracap,-7.0999722,106.61,685.0
+32022208a,Ciletuh,Kab. Sukabumi,Nyalindung,-7.2493889,106.5268333,265.0
+32022401a,UPTD PUPR Surade,Kab. Sukabumi,Waluran,-7.3585833,106.543,50.0
+32022402a,Cigangsa_Surade,Kab. Sukabumi,Jampangkulon,-7.3255833,106.5480556,141.0
+32022602a,Perkebunan Asabaland,Kab. Sukabumi,Simpenan,-7.3246667,106.4130556,
+32023203a,Cikole / BBPBAT,Kota Sukabumi,Cikole,-6.9097222,106.9337778,651.0
+32023206a,Perbawati,Kab. Sukabumi,Cikakak,-6.8526667,106.9528611,1117.0
+32024001a,Bongas_Gegerbitung,Kab. Sukabumi,Geger bitung,-6.99,107.0283333,716.0
+32024103a,Datar Nangka,Kab. Sukabumi,Klapanunggal,-7.2053611,106.8464722,
+32024104a,Cibeber PSDA,Kab. Sukabumi,WARUNG KIARA,-7.2051111,106.9566111,50.0
+32024501a,Tegal Buleud,Kab. Sukabumi,Surade,-7.3595278,106.6616944,90.0
+32024502a,Perkeb. Cikaso,Kab. Sukabumi,Cikembar,-7.3551667,106.6277222,
+32030301a,BPP Cibeber,Kab. Cianjur,Cibeber,-6.93075,107.121,495.0
+32030503a,Cibalagung Cianjur,Kab. Cianjur,Mande,-6.7625278,107.2328056,293.0
+32030504a,Sangiang_Cibarengkok,Kab. Cianjur,Bojong Picung,-6.8726944,107.2565,334.0
+32030505a,PSDA_Ciranjang,Kab. Cianjur,Ciranjang,-6.814,107.2453056,272.0
+32030601a,Bojong Picung_kec,Kab. Cianjur,Bojong Picung,-6.8510556,107.2686667,347.0
+32030605a,Cisokan,Kab. Cianjur,Bojong Picung,-6.8633056,107.2353611,349.0
+32030801a,Mande,Kab. Cianjur,Mande,-6.7699722,107.2,288.0
+32030803a,Janggari,Kab. Cianjur,Mande,-6.7515,107.2596667,241.0
+32031102a,Afd.Tanawati ( kb.Gedeh ),Kab. Cianjur,Cugenang,-6.7984722,107.0413889,1186.0
+32031203a,Vada,Kab. Cianjur,Cikalong Kulon,-6.7329722,107.1832778,420.0
+32031205a,Maleber,Kab. Cianjur,Cikalong Kulon,-6.719,107.2420556,369.0
+32031206a,Cikundul,Kab. Cianjur,Cikalong Kulon,-6.7207778,107.2108333,313.0
+32031302a,Alam Indah Bunga Nusantara,Kab. Cianjur,Sukaresmi,-6.7261944,107.0764722,816.0
+32031401a,Perkeb. Pasir Nangka,Kab. Cianjur,Sukanagara,-7.1446111,107.0814444,785.0
+32031402a,Perkeb. Ciwangi,Kab. Cianjur,Sukanagara,-7.0999722,107.06,985.0
+32031403a,Kec.Sukanegara,Kab. Cianjur,Sukanegara,-7.0977222,107.1316667,917.0
+32031405a,Sukanagara_PSDA,Kab. Cianjur,SUKANAGARA,-7.1031667,107.1205833,879.0
+32031501a,Perkeb. Gn. Rosa,Kab. Cianjur,Campaka,-7.0114722,107.0729444,1008.0
+32031502a,Panyairan,Kab. Cianjur,Campaka,-7.0230278,107.1197778,1057.0
+32031503a,Perkeb. Gn. Cempaka,Kab. Cianjur,Campaka,-7.0374167,107.1144444,1080.0
+32031504a,Kec. Campaka,Kab. Cianjur,Campaka,-6.9983056,107.1423333,1004.0
+32031601a,Bumbang Sari/BPP Kec Takokak,Kab. Cianjur,Takokak,-7.0503611,107.0028611,1009.0
+32031602a,Bunga Melur,Kab. Cianjur,Takokak,-7.0399444,106.9758889,1050.0
+32031701a,Bendung Cikawung_Kadupadak,Kab. Cianjur,Kadupadak,-7.2801667,107.0849444,168.0
+32031802a,Pagelaran,Kab. Cianjur,Pagelaran,-7.2110833,107.1406944,390.0
+32031804a,CiJampang_PSDA,Kab. Cianjur,Pagelaran,-7.1332778,107.15,636.0
+32031902a,Cikoronyo_PSDA,Kab. Cianjur,Tanggeung,-7.2634167,107.1162778,309.0
+32032008a,Cigebang,Kab. Cianjur,Cibinong,-7.3032778,107.125,360.0
+32032101a,Agrabinta 1_ktr Induk(Empagra),Kab. Cianjur,Sindang barang,-7.4081944,106.9916944,80.0
+32032103a,BPP Sindang Barang,Kab. Cianjur,Sindang barang,-7.4527778,107.1378889,32.0
+32032201a,Agrabinta 3_Ciagra,Kab. Cianjur,Agrabinta,-7.4142778,106.9653889,67.0
+32032202a,Haur wangi_Cipeuyeum_Mekarwangi,Kab. Cianjur,Ciranjang,-6.8126944,107.2565,334.0
+32032204a,Agrabinta 2_Salatri,Kab. Cianjur,Agrabinta,-7.4152778,106.9286667,39.0
+32032303a,Cidaun,Kab. Cianjur,Cidaun,-7.4905556,107.345,45.0
+32032501a,Campaka Mulya,Kab. Cianjur,Campaka Mulya,-7.0687778,107.1799722,923.0
+32031001a,Pacet Cianjur,Kab. Cianjur,Ciapanas,-6.7126389,107.0062778,1341.0
+32040501a,Cileunyi Kulon,Kab. Bandung,Cileunyi,-6.9408056,107.74375,715.0
+32041501a,Margaluyu 1/Cipanunjang,Kab. Bandung,Pangalengan,-7.2112778,107.556,1527.0
+32041503a,PLTA Plengan,Kab. Bandung,Pangalengan,-7.1684444,107.5542778,1255.0
+32041504a,Malabar,Kab. Bandung,Pangalengan,-7.2281667,107.6059167,
+32041506a,Cileunca,Kab. Bandung,Pangalengan,-7.1890833,107.5530556,1451.0
+32041510a,Cinkhona,Kab. Bandung,Pangalengan,-7.1864167,107.5770833,1456.0
+32041512a,Perk. Pasirmalang,Kab. Bandung,Pangalengan,-7.2225556,107.5413056,1505.0
+32042501a,Cicalengka,Kab. Bandung,Cicalengka,-6.9813056,107.8300556,712.0
+32042701a,BKP3 Cikancung,Kab. Bandung,Cikancung,-6.9988056,107.8167778,658.0
+32042901a,Ciparay,Kab. Bandung,Ciparay,-7.03375,107.7128333,702.0
+32043109a,Perk. Kertamanah,Kab. Bandung,Pangalengan,-7.1902222,107.6106944,1526.0
+32043110a,Perk. Talun Santosa,Kab. Bandung,Kertasari,-7.2536944,107.6413611,1630.0
+32043201a,Bale Endah,Kab. Bandung,Bale endah,-6.9928056,107.6256667,696.0
+32043502a,Paseh Bandung,Kab. Bandung,Ibun,-7.0999722,107.7675556,1053.0
+32043601a,Kamojang,Kab. Bandung,Ibun,-7.1397222,107.7841111,1517.0
+32043701a,Cibeureum Kab. Bandung,Kab. Bandung,Soreang,-7.0394167,107.4958889,835.0
+32043702a,Soreang Indah,Kab. Bandung,Soreang,-7.0252778,107.5408889,712.0
+32043801a,Patuahwattee,Kab. Bandung,Pasir jambu,-7.2056944,107.4027778,1764.0
+32043803a,Suren,Kab. Bandung,Pasir jambu,-7.2001111,107.4001944,1880.0
+32043903a,Rancasuni,Kab. Bandung,Rancabali,-7.1403611,107.3533056,1516.0
+32043907a,BP3K Ciwidey,Kab. Bandung,Ciwidey,-7.0983889,107.4341667,1097.0
+32043908a,Cisondari,Kab. Bandung,Ciwidey,-7.2220556,107.564,1060.0
+32043909a,Perkeb. Cibuni,Kab. Bandung,Rancabali,-7.1868611,107.3329167,1351.0
+32044001a,Rancabali,Kab. Bandung,Rancabali,-7.1549167,107.3638889,1668.0
+32050301a,Wanaraja,Kab. Garut,Wanaraja,-7.1755556,107.9851944,645.0
+32050401a,Tarogong Kaler,Kab. Garut,Tarogong Kaler,-7.19,107.9,693.0
+32050601a,Banyuresmi,Kab. Garut,Banyuresmi,-7.1704722,107.9464722,689.0
+32050702a,Tarogong Kidul,Kab. Garut,Tarogong Kidul,-7.1985278,107.8771111,777.0
+32050901a,Leles,Kab. Garut,Leles,-7.1356944,107.8570833,734.0
+32051001a,Telagasari_Sukamanah,Kab. Garut,KADUNGORA,-7.0835278,107.8938056,697.0
+32051301a,BPP Kec. Kersamanah,Kab. Garut,Kersamanah,-7.0519167,108.0383056,580.0
+32051401a,Malangbong,Kab. Garut,Malangbong,-7.0603333,108.06,641.0
+32051701a,BP3K Kec. Bayongbong,Kab. Garut,Bayongbong,-7.2705556,107.8205556,998.0
+32051901a,Dayeuh Manggung Garut,Kab. Garut,Cilawu,-7.31325,107.9099444,1103.0
+32052001a,Cisurupan ( pindhn dr pamegatan ),Kab. Garut,Cisurupan,-7.3525278,107.7749167,1316.0
+32052204a,Kebun Cisaruni_Giri awas,Kab. Garut,Cikajang,-7.3607778,107.7468889,1302.0
+32052205a,BP3K Cikajang,Kab. Garut,Cikajang,-7.3651667,107.8112222,1210.0
+32052401a,Singajaya,Kab. Garut,Singajaya,-7.4996389,107.9134167,600.0
+32052701a,Perk. Miramare,Kab. Garut,Cibalong,-7.6873889,107.8871111,230.0
+32052801a,Perk Bunisari,Kab. Garut,Cisompet,-7.5444722,107.8175,68.0
+32052903a,Afd Sancang,Kab. Garut,Cibalong,-7.6843889,107.8138889,438.0
+32052904a,Afd Candra,Kab. Garut,Cibalong,-7.6711667,107.9030556,265.0
+32052905a,Afd. Nagara,Kab. Garut,Cibalong,-7.6676667,107.7770556,
+32053101a,Bungbulang,Kab. Garut,Bungbulang,-7.4669722,107.5999722,435.0
+32053304a,Papandayan,Kab. Garut,Pakenjeng,-7.4580278,107.6382778,1428.0
+32053801a,Limbangan,Kab. Garut,Balubur Limbangan,-7.0357778,107.9836944,
+32053901a,BPP Selaawi,Kab. Garut,Selaawi,-7.0116667,108.0169167,575.0
+32060201a,Karang Nunggal,Kab. Tasikmalaya,Karang Nunggal,-7.6292222,108.1658611,259.0
+32060205a,Wangunwatie,Kab. Tasikmalaya,Karang Nunggal,-7.6024722,108.13525,331.0
+32060501a,Nariewattie Ii,Kab. Tasikmalaya,Salopa,-7.5342222,108.2788056,293.0
+32060502a,BP3K Kec. Cikatomas,Kab. Tasikmalaya,Cikatomas,-7.6100278,108.2655833,274.0
+32060503a,Cayur_Cikatomas,Kab. Tasikmalaya,Cikatomas,-7.6155556,108.2858056,302.0
+32061201a,Sodong Hilir,Kab. Tasikmalaya,Sodong Hilir,-7.4880556,108.0530556,826.0
+32061302a,Perk. Sambawa,Kab. Tasikmalaya,Taraju,-7.4604167,107.9891667,874.0
+32062002a,Ktr Kec. Cineam,Kab. Tasikmalaya,Cineam,-7.4086944,108.3589722,307.0
+32062402a,Singaparna,Kab. Tasikmalaya,Singaparna,-7.3509167,108.1110556,463.0
+32063801a,Pager Agung,Kab. Tasikmalaya,Pager Ageung,-7.1166944,108.1666944,360.0
+32070104a,UPTD Ciamis,Kab. Ciamis,Ciamis,-7.3361667,108.3643056,186.0
+32070601a,Kel. Sumber jaya,Kab. Ciamis,Cihaurbeuti,-7.2346111,108.1986111,
+32070801a,Panjalu,Kab. Ciamis,Panjalu,-7.15,108.2666944,768.0
+32070901a,Kawali,Kab. Ciamis,Kawali,-7.1869722,108.3697778,402.0
+32070902a,BP3K Kawali,Kab. Ciamis,Kawali,-7.1893056,108.3730833,405.0
+32070903a,Bendung Nanggela,Kab. Ciamis,Kawali,-7.1973889,108.3869444,342.0
+32071001a,Panawangan,Kab. Ciamis,Panawangan,-7.1225,108.3802778,693.0
+32071002a,Bendung Jagabaya,Kab. Ciamis,Panawangan,-7.1055556,108.3769167,545.0
+32071502a,Rancah,Kab. Ciamis,Rancah,-7.1974167,108.5006944,348.0
+32071601a,BPP Tambak Sari,Kab. Ciamis,Tambak sari,-7.2487778,108.5424167,385.0
+32073001a,Cisaga,Kab. Ciamis,Cisaga,-7.3425,108.5155556,128.0
+32073002a,Lemah Neundeut,Kab. Ciamis,Cisaga,-7.3091389,108.5021667,132.0
+32073501a,Bantardawa,Kab. Ciamis,Purwadadi,-7.4363889,108.6238889,46.0
+32072101a,Afd. Putra Pinggan,Kab. Pangandaran,Kalipucang,-7.6386111,108.6962222,250.0
+32072102a,Kalipucang,Kab. Pangandaran,Kalipucang,-7.6461667,108.7504167,25.0
+32072202a,BP3K_Pananjung  Pangandaran,Kab. Pangandaran,Pangandaran,-7.6830278,108.6498889,9.0
+32072401a,Parigi,Kab. Pangandaran,Parigi,-7.7,108.4899722,24.0
+32072502a,BPP Cijulang_Margacinta,Kab. Pangandaran,Cijulang,-7.7113889,108.4891667,23.0
+32072602a,BPP Kec. Cimerak,Kab. Pangandaran,Cimerak,-7.7510833,108.4390833,65.0
+32180201a,Kondang Jajar_Perhubpindo_Cijulang_Nusawiru,Kab. Pangandaran,Cijulang,-7.7241389,108.4896111,8.0
+32180301a,Afd Cimerak,Kab. Pangandaran,Cimerak,-7.7654167,108.3859722,111.0
+32080201a,Ciniru,Kab. Kuningan,Ciniru,-7.0428611,108.4999167,278.0
+32080301a,Subang Kuningan,Kab. Kuningan,Subang,-7.1286389,108.5259167,310.0
+32080401a,Ciwaru,Kab. Kuningan,Ciwaru,-7.0770278,108.6275833,175.0
+32080601a,Lur Agung,Kab. Kuningan,Lebakwangi,-7.0013333,108.5896389,171.0
+32080801a,Garawangi,Kab. Kuningan,Garawangi,-7.0026944,108.5463611,249.0
+32080901a,Kuningan,Kab. Kuningan,Kuningan,-6.9890278,108.4843056,471.0
+32081002a,Ciawi Gebang,Kab. Kuningan,Ciawi Gebang,-6.9754722,108.5919444,204.0
+32081101a,Cikeusik,Kab. Kuningan,Cidahu,-6.9623333,108.6802222,42.0
+32081201a,Bendung Lame,Kab. Kuningan,Jalaksana,-6.9116667,108.4951944,512.0
+32081301a,Linggarjati/Singkup/Cilimus,Kab. Kuningan,Cilimus,-6.8668889,108.5021389,422.0
+32081402a,Mandi Rancan,Kab. Kuningan,Mandirancan,-6.80975,108.4683056,301.0
+32081501a,Selajambe,Kab. Kuningan,Selajambe,-7.1210556,108.5056389,311.0
+32081601a,Kramat Mulya 67,Kab. Kuningan,Kramat Mulya,-6.9303889,108.4918333,529.0
+32081701a,Gunung Sirah,Kab. Kuningan,Darma,-6.9860833,108.3905556,931.0
+32081704a,Waduk Darma,Kab. Kuningan,Darma,-7.0085556,108.4163056,737.0
+32081801a,Cigugur,Kab. Kuningan,Cigugur,-6.9516944,108.4706944,707.0
+32082806a,Cibeureum_bendg Cibogo,Kab. Kuningan,Cibeureum,-7.0882222,108.7211667,197.0
+32090101a,Ambit,Kab. Cirebon,Waled,-6.9166944,108.6832778,25.0
+32090201a,Jatiseeng,Kab. Cirebon,Ciledug,-6.9019722,108.7399722,16.0
+32090501a,Gebang Udik,Kab. Cirebon,Babakan,-6.8528056,108.7227778,10.0
+32090601a,Seuseupan,Kab. Cirebon,Karang Sembung,-6.8898889,108.6186944,36.0
+32090602a,Karangwangi,Kab. Cirebon,Karang Sembung,-6.85,108.65,30.0
+32090701a,Panongan,Kab. Cirebon,Lemah abang,-6.8622222,108.5666944,100.0
+32090702a,Sedong I,Kab. Cirebon,Sedong,-6.8666667,108.5666667,130.0
+32090705a,Sindang laut ( survei 2018 ),Kab. Cirebon,Lemah abang,-6.8298611,108.6218056,22.0
+32090801a,Bunder,Kab. Cirebon,Kaliwedi,-6.6028889,108.3859722,16.0
+32091001a,Gumulung Lebak,Kab. Cirebon,Astana Japura,-6.8166944,108.5706389,40.0
+32091201a,Mundu Mesigit,Kab. Cirebon,Mundu,-6.7799722,108.5818889,2.0
+32091203a,Setupatok Selatan,Kab. Cirebon,Mundu,-6.79,108.5699722,21.0
+32091204a,Penpen,Kab. Cirebon,Mundu,-6.7856667,108.57925,41.0
+32091205a,Pamengkang,Kab. Cirebon,Mundu,-6.7640556,108.5589167,19.0
+32091301a,Buluh_Cibuluh,Kab. Cirebon,Greget,-6.8226111,108.5560278,219.0
+32091401a,Cangkol,Kab. Cirebon,Talun,-6.7556944,108.5105556,3.0
+32091501a,Wanasaba kidul,Kab. Cirebon,Sumber,-6.7776389,108.4897778,116.0
+32091502a,Sindang Jawa,Kab. Cirebon,Dukupuntang,-6.6699722,108.45,115.0
+32091704a,Kepuh,Kab. Cirebon,Palimanan,-6.7523333,108.4179444,58.0
+32091901a,Tukmudal,Kab. Cirebon,Sumber,-6.7544722,108.4695278,65.0
+32091902a,Cangkring,Kab. Cirebon,Plered,-6.67575,108.4949444,5.0
+32092206a,Karang Kendal,Kab. Cirebon,Kapetakan,-6.5878056,108.5005,1.0
+32092207a,Losari,Kab. Cirebon,Kapetakan,-6.8358056,108.6216667,5.0
+32092304a,Klangenan,Kab. Cirebon,Palimanan,-6.7404444,108.4301944,26.0
+32092401a,Arjawinangun,Kab. Cirebon,ARJAWINANGUN,-6.64,108.4199722,14.0
+32092601a,Walahar Cirebon,Kab. Cirebon,Gempol,-6.715,108.3677222,34.0
+32092701a,Luwung kencana,Kab. Cirebon,Susukan,-6.6223889,108.3399444,0.0
+32092801a,Gegesik,Kab. Cirebon,Gegesik,-6.6013889,108.4159167,26.0
+32093301a,Cangkuang,Kab. Cirebon,Pabuaran,-6.8836111,108.7113611,5.0
+32094001a,Karangasem,Kab. Cirebon,Plumbon,-6.7009722,108.4804722,28.0
+32094002a,Bendung Ampera,Kab. Cirebon,Jamblang,-6.69836111,108.45775,39.0
+32100101a,Sadawangi,Kab. Majalengka,Lemah Sugih,-6.9767778,108.18025,595.0
+32100202a,Werasari,Kab. Majalengka,Malausma,-7.0371111,108.2347222,706.0
+32100203a,Cirenang,Kab. Majalengka,Lemahsugih,-6.99825,108.1990556,416.0
+32100301a,Rawa,Kab. Majalengka,CINGAMBUL,-7.0398056,108.354,605.0
+32100302a,Cikijing,Kab. Majalengka,Cikijng,-7.0097778,108.3497778,596.0
+32100401a,Sunia,Kab. Majalengka,Banjaran,-6.9555278,108.335,855.0
+32100402a,Talaga,Kab. Majalengka,Talaga,-6.9763889,108.3116944,636.0
+32100403a,Banjaran,Kab. Majalengka,Banjaran,-6.9670833,108.3136667,637.0
+32100501a,Panyangkaran,Kab. Majalengka,Maja,-6.8945833,108.3107778,622.0
+32100601a,Pasanggrahan,Kab. Majalengka,Maja,-6.88375,108.2925833,514.0
+32100602a,Maja/Ciawi (Survei 2018),Kab. Majalengka,Maja,-6.8809444,108.3038889,552.0
+32100801a,Sukahaji,Kab. Majalengka,Sukahaji,-6.8144167,108.2919444,181.0
+32100901a,Pajajar,Kab. Majalengka,Sindang,-6.8240833,108.3378056,472.0
+32100902a,Payung,Kab. Majalengka,Raja Galuh,-6.8313056,108.3629444,523.0
+32100904a,Rajagaluh,Kab. Majalengka,Raja Galuh,-6.7735833,108.3389167,139.0
+32101001a,Lame,Kab. Majalengka,Leuwimunding,-6.7640833,108.3345278,145.0
+32101102a,Leuweng Gede,Kab. Majalengka,Jatiwangi,-6.75,108.25,45.0
+32101103a,BPP Jatiwangi,Kab. Majalengka,Jatiwangi,-6.7244444,108.2769167,70.0
+32101301a,Karang Sembung,Kab. Majalengka,Kadipaten,-6.75,108.1666667,53.0
+32101402a,BP3K Kertajati,Kab. Majalengka,Kertajati,-6.6933056,108.1843056,50.0
+32101403a,Pakumbahan,Kab. Majalengka,Kertajati,-6.712,108.1739444,71.0
+32101501a,PG. Jatitujuh,Kab. Majalengka,Jati tujuh,-6.5954444,108.2399722,36.0
+32101502a,Ktr. Camat Jati Tujuh,Kab. Majalengka,Jati tujuh,-6.6453611,108.2299444,45.0
+32101504a,Rentang,Kab. Majalengka,Jati tujuh,-6.6633333,108.2201389,41.0
+32102001a,Majalengka,Kab. Majalengka,Cigasong,-6.8333056,108.25,213.0
+32102002a,Cigasong,Kab. Majalengka,Cigasong,-6.8438333,108.25325,213.0
+32101106a,Sta. Met Jatiwangi,Kab. Majalengka,Jatiwangi,-6.73,108.26,42.0
+32110302a,BPP Darmaraja/UPTD PKP Kec. Darmaraja,Kab. Sumedang,Darmaraja,-6.9077778,108.0645833,322.0
+32110303a,PUPR Situraja,Kab. Sumedang,JATIGEDE,-6.9191667,108.0745,283.0
+32110701a,Conggeang,Kab. Sumedang,BUAH DUA,-6.7405,108.0098889,375.0
+32110801a,Paseh Sumedang,Kab. Sumedang,Conggeang,-6.7984722,108.0163056,434.0
+32111101a,Tanjung Sari,Kab. Sumedang,Tanjung medar,-6.9,107.7999722,864.0
+32111501a,PEDCA UNPAD Jatinangor,Kab. Sumedang,Paseh,-6.9222222,107.7719444,775.0
+32111502a,UPTD Pertanian Kec. Jatinangor,Kab. Sumedang,Ujung Jaya,-6.9327778,107.7776944,741.0
+32111601a,Rancakalong,Kab. Sumedang,Darmaraja,-6.8253333,107.8458056,833.0
+32111703a,BPBD Sumedang Selatan,Kab. Sumedang,Sumedang Selatan,-6.8625833,107.9202778,457.0
+32112101a,Sindang Laya,Kab. Sumedang,Rancakalong,-6.7668056,107.8403611,567.0
+32112201a,BPP Cimalaka,Kab. Sumedang,Cimalaka,-6.8145278,107.9504167,545.0
+32112401a,Tomo,Kab. Sumedang,Tanjungsari,-6.7616667,108.1358056,45.0
+32112501a,Ujung Jaya,Kab. Sumedang,Tomo,-6.7099722,108.0999722,50.0
+32120101a,Gantar,Kab. Indramayu,Gantar,-6.5266111,107.9729167,29.0
+32120102a,Cipancuh,Kab. Indramayu,Gantar,-6.4877778,107.9444167,32.0
+32120103a,Bantar Huni,Kab. Indramayu,Gantar,-6.5891111,107.9511389,53.0
+32120201a,Kroya,Kab. Indramayu,Kroya,-6.4833333,108.05,8.0
+32120203a,Temiyang,Kab. Indramayu,Kroya,-6.4868889,108.0211111,23.0
+32120301a,Gabus Wetan,Kab. Indramayu,Gabus Wetan,-6.4397222,108.078,8.0
+32120302a,Leuweng Semut,Kab. Indramayu,Bongas,-6.4448889,108.0200278,8.0
+32120303a,Karang Asem,Kab. Indramayu,Gabus Wetan,-6.3921389,108.0534722,12.0
+32120304a,Bankir,Kab. Indramayu,Loh Bener,-6.3850556,108.2920556,7.0
+32120401a,Cikedung Indramayu,Kab. Indramayu,Cikedung,-6.4981944,108.1680833,30.0
+32120402a,Sumur Watu,Kab. Indramayu,Terisi,-6.5253611,108.1260833,32.0
+32120502a,Tugu,Kab. Indramayu,Lelea,-6.5178333,108.2121667,21.0
+32120601a,Sukadana_Sukaperna,Kab. Indramayu,Tukdana,-6.5455278,108.3153333,18.0
+32120702a,Ujungaris,Kab. Indramayu,Widasari,-6.4599722,108.29,7.0
+32120801a,Kertasemaya,Kab. Indramayu,Kertasemaya,-6.5248056,108.3511389,333.0
+32120802a,Bondan,Kab. Indramayu,Sukagumiwang,-6.6056667,108.3001111,25.0
+32120903a,Krangkeng,Kab. Indramayu,Krangkeng,-6.5036944,108.4845833,19.0
+32121001a,Kedokan Bunder,Kab. Indramayu,Kedokan Bunder,-6.5009,108.4268889,12.0
+32121101a,Juntinyuat,Kab. Indramayu,Juntinyuat,-6.4342778,108.4309,15.0
+32121201a,Sudi Kampiran,Kab. Indramayu,Sliyeg,-6.4543611,108.3401944,12.0
+32121301a,Jati Barang,Kab. Indramayu,Jati Barang,-6.4893889,108.3093056,4.0
+32121501a,Bugis,Kab. Indramayu,Anjatan,-6.3089,107.9315,18.0
+32121502a,Indramayu 1,Kab. Indramayu,Indramayu,-6.3456944,108.3236944,11.0
+32121801a,Loh Bener 1,Kab. Indramayu,Loh Bener,-6.4053889,108.2830833,7.0
+32121802a,Cidempet,Kab. Indramayu,Arahan,-6.3527778,108.2468889,20.0
+32122001a,Losarang,Kab. Indramayu,Losarang,-6.40525,108.1506389,14.0
+32122101a,Bulak,Kab. Indramayu,Kandang haur,-6.3621944,108.114,10.0
+32122203a,Sudimampir lor,Kab. Indramayu,Balongan,-6.4015,108.3670833,14.0
+32122301a,Anjatan 1,Kab. Indramayu,Anjatan,-6.3452778,107.9555278,7.0
+32122304a,Wanguk,Kab. Indramayu,Anjatan,-6.4181389,107.9620278,7.0
+32122401a,Tulang Kacang,Kab. Indramayu,Patrol,-6.3621667,108.0003889,9.0
+32122402a,Bugel,Kab. Indramayu,Patrol,-6.2989167,107.9845833,12.0
+32122403a,Sukra,Kab. Indramayu,Sukra,-6.3095833,107.936,9.0
+32122601a,Terisi,Kab. Indramayu,Terisi,-6.482,108.1508889,15.0
+32121602a,Rancabango,Kab. Subang,Patok Beusi,-6.3770556,107.6709167,43.0
+32130102a,Ciseuti,Kab. Subang,JALANCAGAK,-6.6730556,107.6744167,579.0
+32130103a,Curug Agung,Kab. Subang,SAGALAHERANG,-6.6326111,107.6656389,322.0
+32130104a,Cinangling,Kab. Subang,DAWUAN,-6.5575,107.6886111,256.0
+32130301a,Dangdeur,Kab. Subang,Subang,-6.5469167,107.7377778,105.0
+32130303a,PCH Subang,Kab. Subang,Subang,-6.5524167,107.7536667,90.0
+32130404a,Jatiroke (Survei 2018),Kab. Subang,Ciasem,-6.3224722,107.7298611,34.0
+32130503a,Tanjung,Kab. Subang,Pabuaran,-6.3893889,107.5411944,48.0
+32130703a,Pegaden,Kab. Subang,Pegaden Barat,-6.4905556,107.7866667,95.0
+32130802a,Cigadung,Kab. Subang,Binong,-6.3963889,107.8300278,37.0
+32130803a,Pawelutan,Kab. Subang,Binong,-6.4030556,107.8041111,59.0
+32130904a,Ciasem,Kab. Subang,CIASEM,-6.3541389,107.6626111,35.0
+32131002a,Cigugur Subang,Kab. Subang,Pusakajaya,-6.3300556,107.8999167,19.0
+32131003a,Karang Anyar Subang,Kab. Subang,Pusakanagara,-6.2963333,107.9081389,5.0
+32131004a,Pusakanagara,Kab. Subang,Pusakanagara,-6.2853056,107.8773056,21.0
+32131101a,Pamanukan,Kab. Subang,Pamanukan,-6.2820556,107.8159167,20.0
+32131301a,Cilamaya Girang_Subang,Kab. Subang,Blanakan,-6.27075,107.6067778,13.0
+32131501a,Salam Darma,Kab. Subang,Compreng,-6.4208889,107.8928889,36.0
+32131601a,Ciberes,Kab. Subang,PATOK BEUSI,-6.3760556,107.5830556,38.0
+32132001a,Cipeundeuy,Kab. Subang,Cipendeuy,-6.5013889,107.5608056,126.0
+32132201a,Karangtoman,Kab. Subang,Cikaum,-6.3626667,107.7265,33.0
+32132202a,Tanjungsari,Kab. Subang,Cikaum,-6.3972222,107.7463333,33.0
+32132302a,Ponggang,Kab. Subang,Sagala Herang,-6.6648056,107.6305556,608.0
+32132501a,Tambak dahan,Kab. Subang,Tambak Dahan,-6.3482222,107.8154167,20.0
+32132502a,Wanasari,Kab. Subang,Tambak Dahan,-6.3554167,107.7664167,30.0
+32132503a,Bojongkeding,Kab. Subang,TAMBAK DAHAN,-6.3539444,107.85275,33.0
+32132601a,Kasomalang,Kab. Subang,Kaso malang,-6.6968889,107.7343333,353.0
+32132802a,Cibandung,Kab. Subang,PEGADEN BARAT,-6.4696667,107.7485556,63.0
+32130402a,Lanud Suryadarma_Kalijati Subang,Kab. Subang,Kalijati,-6.5289722,107.6599722,87.0
+32140101a,Purwakarta,Kab. Purwakarta,Purwakarta,-6.5249722,107.4475278,115.0
+32140102a,Sadang,Kab. Purwakarta,Sadang,-6.5272778,107.4598889,109.0
+32140201a,Cinangka Purwakarta,Kab. Purwakarta,Cinangka Purwakarta,-6.4287778,107.4605,72.0
+32140203a,Ktr. Camat Campaka,Kab. Purwakarta,Ktr. Camat Campaka,-6.51,107.48,97.0
+32140205a,Cibukamanah,Kab. Purwakarta,Cibukamanah,-6.5514167,107.5151111,75.0
+32140206a,Cikumpay,Kab. Purwakarta,Cikumpay,-6.4691389,107.5088611,83.0
+32140207a,Pundong,Kab. Purwakarta,Pundong,-6.4387778,107.5110833,38.0
+32140302a,Darangdan,Kab. Purwakarta,Darangdan,-6.6752222,107.4267222,512.0
+32140303a,Cikao Bandung,Kab. Purwakarta,Cikao Bandung,-6.5113056,107.4029722,36.0
+32140305f,Gunung Anaga,Kab. Purwakarta,Gunung Anaga,-6.6188333,107.3215,278.0
+32140603a,Gunung Hejo,Kab. Purwakarta,Gunung Hejo,-6.6669444,107.4211944,487.0
+32140604a,Cisomang,Kab. Purwakarta,Cisomang,-6.6918889,107.4186944,405.0
+32140901a,Wanayasa,Kab. Purwakarta,Wanayasa,-6.6763611,107.5544167,659.0
+32140902a,Ciracas,Kab. Purwakarta,Ciracas,-6.6803889,107.5813889,749.0
+32141601a,Pondok Salam,Kab. Purwakarta,Pondok Salam,-6.6186389,107.4977778,289.0
+32150101a,Plawad,Kab. Karawang,Karawang Timur,-6.2943889,107.3450833,37.0
+32150201a,Ciptasari,Kab. Karawang,Pangkalan,-6.5097778,107.21825,43.0
+32150202a,Tegalwaru,Kab. Karawang,Tegal waru,-6.5258611,107.2253889,111.0
+32150301a,Teluk Jambe,Kab. Karawang,Teluk Jambe Timur,-6.3366944,107.3116389,23.0
+32150504a,Walahar Karawang,Kab. Karawang,Klari,-6.3839722,107.3613611,46.0
+32150506a,Cileuntah,Kab. Karawang,Klari,-6.4293056,107.3843056,54.0
+32150601a,Pataruman,Kab. Karawang,Rengas Dengklok,-6.2262222,107.2976389,26.0
+32150602a,Rengas Dengklok,Kab. Karawang,Kutawaluya,-6.1569444,107.3045,15.0
+32150603a,Pacing Karawang,Kab. Karawang,Rengas Dengklok,-6.1165833,107.2729722,31.0
+32150604a,Gempol Lor,Kab. Karawang,Pedes,-6.1035278,107.3309167,9.0
+32150801a,Pangakaran,Kab. Karawang,Batu Jaya,-6.0216667,107.1608611,1.0
+32150802a,Batu Jaya,Kab. Karawang,Batu Jaya,-6.1014167,107.2175833,29.0
+32150803a,Teluk Bango Karawang,Kab. Karawang,Batu Jaya,-6.0940278,107.2106111,26.0
+32151101a,Cibuaya,Kab. Karawang,Cibuaya,-6.0369444,107.3408333,18.0
+32151201a,Teluk Buyung,Kab. Karawang,Pakis Jaya,-6.0476111,107.1352222,21.0
+32151301a,Pedes,Kab. Karawang,Pedes,-6.0935833,107.3693056,7.0
+32151401a,Ciherang Karawang,Kab. Karawang,Jatisari,-6.3783333,107.5009,45.0
+32151404a,Telar,Kab. Karawang,Jatisari,-6.36575,107.5195833,52.0
+32151406a,Barubug,Kab. Karawang,Jatisari,-6.3991389,107.5284167,54.0
+32151408a,Cikalong,Kab. Karawang,Jatisari,-6.3705,107.5527778,29.0
+32151409a,Jatisari_PJT,Kab. Karawang,Jatisari,-6.3659167,107.5276667,41.0
+32151410a,Citapen,Kab. Karawang,Jatisari,-6.3680833,107.5438611,0.0
+32151502a,Kecemek (survei 2017),Kab. Karawang,Cilamaya kulon,-6.2648056,107.5208889,36.0
+32151503a,Pesirukem,Kab. Karawang,Cilamaya Wetan,-6.2074167,107.5379167,27.0
+32151601a,Kamurang/Ceplik,Kab. Karawang,Tirtamulya,-6.3242222,107.4837778,35.0
+32151701a,Telagasari_Cilewu,Kab. Karawang,Telaga sari,-6.2929167,107.3938056,36.0
+32151802a,Rawamerta,Kab. Karawang,Rawamerta,-6.2634167,107.3679167,24.0
+32151901a,Peunduey,Kab. Karawang,Lemah Abang,-6.2791111,107.4714444,37.0
+32152003a,Kedung Saga,Kab. Karawang,Tempuran,-6.1334167,107.4324444,4.0
+32152004a,Pegadungan,Kab. Karawang,Tempuran,-6.1985556,107.4542778,5.0
+32152102a,Leuweung Seureuh,Kab. Karawang,Majalaya,-6.3376389,107.3649167,0.0
+32152603a,Karawang,Kab. Karawang,Karawang timur,-6.3128611,107.3224444,0.0
+32152901a,Tamelang,Kab. Karawang,Purwasari,-6.3871667,107.4023056,46.0
+32160601a,BPP Tambun,Kab. Bekasi,Tambun selatan,-6.2166667,107.0833056,21.0
+32160701a,Cibitung,Kab. Bekasi,Cibitung,-6.2276667,107.0938056,0.0
+32160801a,Babakan,Kab. Bekasi,Sukawangi,-6.1279444,107.0612222,20.0
+32160901a,Cipayung,Kab. Bekasi,Cikarang Timur,-6.3020278,107.2269444,61.0
+32160903a,Bendung Cikarang,Kab. Bekasi,Cikarang Utara,-6.2921944,107.1180278,46.0
+32160904a,Sie. Lemah Abang,Kab. Bekasi,Cikarang Utara,-6.2634167,107.1641667,25.0
+32161101a,Bend. Lemah Abang,Kab. Bekasi,Cikarang Utara,-6.2683333,107.1841111,40.0
+32161102a,Rengas Bandung,Kab. Bekasi,Cikarang Timur,-6.2450278,107.2207778,17.0
+32161201a,Teluk Bango Bekasi,Kab. Bekasi,Pabayuran,-6.1043333,107.2318889,21.0
+32161303a,Pacing Bekasi,Kab. Bekasi,Pabayuran,-6.1450556,107.2772222,23.0
+32161304a,Pabayuran/ Kertasari,Kab. Bekasi,Pabayuran,-6.2136111,107.2764167,0.0
+32161501a,Srengseng,Kab. Bekasi,Sukatani,-6.1725,107.1801389,51.0
+32161601a,Tapak Serang,Kab. Bekasi,Sukawangi,-6.1296389,107.0624167,25.0
+32161701a,Gabus,Kab. Bekasi,Tambun utara,-6.1673611,107.0488333,19.0
+32161801a,Setu,Kab. Bekasi,Setu,-6.3430833,107.0437778,61.0
+32162003a,Bendung Cibeet,Kab. Bekasi,Teluk Jambe,-6.3912778,107.2213333,11.0
+32162201a,Cibogo_cibarusah,Kab. Bekasi,Cibarusah,-6.4234722,107.0861111,90.0
+32170201a,Sukawana,Kab. Bandung Barat,Parongpong,-6.7815556,107.5869722,1570.0
+32170303a,Perk. Sukawana,Kab. Bandung Barat,Parongpong,-6.78625,107.5868889,1483.0
+32170402a,Maswati,Kab. Bandung Barat,Cikalong Wetan,-6.7598056,107.4331944,450.0
+32170406a,Perk. Pangheotan,Kab. Bandung Barat,Cikalong Wetan,-6.7545,107.4896667,931.0
+32170407a,Perk. Panglejar,Kab. Bandung Barat,Cikalong Wetan,-6.7179722,107.4489722,708.0
+32170501a,Cirata,Kab. Bandung Barat,Cipeundeuy,-6.7021667,107.3679444,252.0
+32170502a,Cipicung,Kab. Bandung Barat,CIPEUNDEUY,-6.7262778,107.3275833,239.0
+32170702a,Cimeta,Kab. Bandung Barat,Cipatat,-6.8174444,107.3820833,382.0
+32170706a,Rajamandala,Kab. Bandung Barat,Cipatat,-6.8426667,107.3488333,316.0
+32170707a,Dam Saguling,Kab. Bandung Barat,Saguling,-6.91225,107.3680556,656.0
+32170801a,Padalarang,Kab. Bandung Barat,Padalarang,-6.8540278,107.4763056,683.0
+32171101a,Cililin,Kab. Bandung Barat,Cililin,-6.9489722,107.4521667,652.0
+32171401a,Sindangkerta,Kab. Bandung Barat,Sindangkerta,-6.9917222,107.4086389,740.0
+32171502a,Perk. Montaya,Kab. Bandung Barat,Gunung Halu,-7.0262778,107.3119167,1049.0
+32710101a,Empang,Kota Bogor,Bogor Selatan,-6.6116944,106.7913889,266.0
+32710201a,Katulampa,Kota Bogor,Bogor Timur,-6.6332778,106.8341944,361.0
+32710302a,Kb. Percob. Cimanggu,Kota Bogor,Bogor Barat,-6.5773056,106.7881389,229.0
+32710501a,Kebun Raya Bogor,Kota Bogor,Bogor Tengah,-6.5987778,106.7955833,280.0
+32710401a,Darmaga,Kota Bogor,Bogor Barat,-6.5535833,106.7498333,207.0
+32720201a,Ciaul,Kota Sukabumi,Cikole,-6.9171667,106.9446111,664.0
+32720601a,Cadin_PSDA Sukabumi,Kota Sukabumi,Lembur situ,-6.95,106.9199722,
+32720602a,Situ mekar,Kota Sukabumi,Lembur situ,-6.9691944,106.9021111,475.0
+32730201a,Bandung_Saguling ( puslit air ),Kota Bandung,Coblong,-6.8825278,107.6144167,826.0
+32730801a,PLTA Bengkok,Kota Bandung,Cidadap,-6.8617778,107.6244722,858.0
+32731304a,Lengkong/ Telaga Bodas,Kota Bandung,Lengkong,-6.9284444,107.6226111,706.0
+32730501a,Lanud Husein,Kota Bandung,Cicendo,-6.9020556,107.5760833,736.0
+32730701a,Sta. Geofisika Bandung,Kota Bandung,Sukajadi,-6.8835278,107.5968056,791.0
+32750102a,Rawa Dukuh,Kota Bekasi,Bekasi Timur,-6.2261389,107.0298889,55.0
+32750201a,Kranji,Kota Bekasi,Bekasi utara,-6.2220833,107.0036111,30.0
+32750401a,Bendung Bekasi,Kota Bekasi,Bekasi Timur,-6.2499167,106.99775,55.0
+32750901a,Cikeas,Kota Bekasi,Jatiasih,-6.3056111,106.96225,93.0
+32013301a,Depok_BMKG_Sukmajaya,Kota Depok,Sukmajaya,-6.4053056,106.8458056,109.0
+32760102a,Lab.Perikanan Depok,Kota Depok,Pancoran mas,-6.4002222,106.8146944,107.0
+32760601a,Beji Depok,Kota Depok,Beji Kota,-6.3806389,106.8065556,98.0
+32780401a,Cigede_Sindang galih,Kota Tasikmalaya,Indihiang,-7.29,108.2,403.0
+32780502a,Talagasari_Kawalu,Kota Tasikmalaya,Kawalu,-7.3791389,108.1974167,329.0
+32781001a,Lanud_Wiriadinata,Kota Tasikmalaya,Cibeureum,-7.3448333,108.2429444,360.0
+32790201a,Afd. Mandalareh,Kota Banjar,Pataruman,-7.3642222,108.58975,17.0
+32073201a,Adf. Ciaren_Batu Lawang,Kota Banjar,Pataruman,-7.4168333,108.5639722,27.0
+32770302a,Cimahi,Kota Cimahi,Cimahi Utara,-6.86875,107.5557222,779.0
+auto-smpk-sukapura,SMPK Sukapura,Kota Cirebon,Kejaksan,-6.707975,108.549701,3.0

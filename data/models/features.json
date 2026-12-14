@@ -1,0 +1,37 @@
+{
+  "model": "Random Forest (Tuned)",
+  "target": "submerged_house",
+  "target_transform": "log1p",
+  "inverse_transform": "expm1",
+  "numeric_features": [
+    "rr_mm",
+    "jarak_km",
+    "station_elevation_m",
+    "latitude",
+    "longitude",
+    "bulan",
+    "musim_hujan",
+    "rr_mm_hilang",
+    "pos_lintas_wilayah",
+    "riwayat_kab_laju",
+    "riwayat_kec_laju",
+    "riwayat_kab_mean",
+    "riwayat_kec_mean"
+  ],
+  "categorical_features": [
+    "kab_kota_banjir"
+  ],
+  "prior_k": 5,
+  "laju_origin": "2019-12-31",
+  "laju_min_hari": 90,
+  "train_period": "2020-2024",
+  "test_period": "2025",
+  "versions": {
+    "python": "3.13.18",
+    "scikit-learn": "1.6.1",
+    "xgboost": "3.4.1",
+    "lightgbm": "4.6.0",
+    "pandas": "2.2.3",
+    "numpy": "2.4.6"
+  }
+}

@@ -1,0 +1,9 @@
+{
+ "bootstrap": {
+  "selisih": 0.149,
+  "ci_low": 0.087,
+  "ci_high": 0.21,
+  "persen_resample": 100
+ },
+ "catatan": "Angka bootstrap dari run Colab tim. Ubah jika hasil run berbeda."
+}

@@ -1,0 +1,12 @@
+{
+  "labels": [
+    "Rendah",
+    "Sedang",
+    "Tinggi"
+  ],
+  "batas_aktual_rumah": [
+    10,
+    100
+  ],
+  "classifier_min_samples_leaf": 15
+}

@@ -1,0 +1,15 @@
+,mean_abs_shap,persen_kontribusi
+riwayat_kec_mean,0.3448,23.0
+riwayat_kab_mean,0.2961,19.8
+station_elevation_m,0.2018,13.5
+kab_kota_banjir,0.1306,8.7
+latitude,0.1255,8.4
+longitude,0.1061,7.1
+riwayat_kab_laju,0.0958,6.4
+riwayat_kec_laju,0.0811,5.4
+rr_mm,0.0463,3.1
+bulan,0.0342,2.3
+jarak_km,0.026,1.7
+musim_hujan,0.0057,0.4
+pos_lintas_wilayah,0.0028,0.2
+rr_mm_hilang,0.0003,0.0
