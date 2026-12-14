@@ -1,5 +1,7 @@
 # FloodSense
 
+Aplikasi: https://floodsense-grup7.streamlit.app
+
 Estimasi dampak banjir (jumlah rumah terendam) di Jawa Barat dari data historis 2020-2025.
 Aplikasi memperkirakan dampak JIKA banjir terjadi. Bukan prakiraan cuaca dan bukan prediksi kejadian banjir.
 
